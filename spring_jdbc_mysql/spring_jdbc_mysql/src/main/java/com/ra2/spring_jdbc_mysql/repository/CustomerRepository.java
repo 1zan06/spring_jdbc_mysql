@@ -21,6 +21,7 @@ public class CustomerRepository {
     private static final String UPDATE_COMPLETO_SQL = "UPDATE customers SET name=?, description=?, age=?, course=? WHERE id=?";
     private static final String UPDATE_PARCIAL_SQL = "UPDATE customers SET name=?, age=? WHERE id=?";
     private static final String DELETE_SQL = "DELETE FROM customers WHERE id=?";
+    private static final String UPDATE_IMAGE_PATH_SQL = "UPDATE customers SET image_path=? WHERE id=?";
 
 
 
@@ -80,5 +81,9 @@ public class CustomerRepository {
 
     public int deleteById(Long id) {
         return jdbcTemplate.update(DELETE_SQL, id);
+    }
+
+    public int updateImagePath(Long id, String path) {
+        return jdbcTemplate.update(UPDATE_IMAGE_PATH_SQL, path, id);
     }
 }
