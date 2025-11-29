@@ -1,0 +1,26 @@
+{
+  "data": {
+    "count": 3,
+    "control": "OK",
+    "users": [
+      {
+        "name": "Alex Smith",
+        "description": "JSON User 1",
+        "email": "alex@example.com",
+        "password": "123"
+      },
+      {
+        "name": "Beth Johnson",
+        "description": "JSON User 2",
+        "email": "beth@example.com",
+        "password": "456"
+      },
+      {
+        "name": "Carlos Ruiz",
+        "description": "JSON User 3",
+        "email": "carlos@example.com",
+        "password": "789"
+      }
+    ]
+  }
+}

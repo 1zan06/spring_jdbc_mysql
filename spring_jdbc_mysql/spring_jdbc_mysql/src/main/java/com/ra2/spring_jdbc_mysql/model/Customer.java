@@ -10,6 +10,7 @@ public class Customer {
     private String course;
     private LocalDateTime dataCreated;
     private LocalDateTime dataUpdated;
+    private String imagePath;
 
     public Customer() {}
 
@@ -41,6 +42,9 @@ public class Customer {
 
     public LocalDateTime getDataUpdated() { return dataUpdated; }
     public void setDataUpdated(LocalDateTime dataUpdated) { this.dataUpdated = dataUpdated; }
+
+    public String getImagePath() { return imagePath;}
+    public void setImagePath(String imagePath) { this.imagePath = imagePath; }
 
     @Override
     public String toString() {
